@@ -34,6 +34,7 @@
 ---    
 
 ## 😎 Profile
+- **GazziLabs - AI Research Engineer (Current Position)**
 - Kyung Hee University, Republic of Korea.
   - B.S. student at Department of Software Convergence (2020.03~2024.02)
   - M.S. student at Department of Artificial Intelligence (2024.03~2026.02)
